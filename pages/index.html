@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СтомЛэнд - Лучшая стоматология в Минске | Современное лечение зубов</title>
+    <meta name="description" content="СтомЛэнд - ведущая стоматологическая клиника в Минске. Профессиональное лечение зубов, имплантация, ортодонтия. Современное оборудование, опытные врачи. Записаться на консультацию ☎ +375 29 128 63 01">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stomland.by/">
+    <meta property="og:title" content="СтомЛэнд - Лучшая стоматология в Минске">
+    <meta property="og:description" content="Профессиональное лечение зубов, имплантация, ортодонтия. Современное оборудование, опытные врачи.">
+    <meta property="og:image" content="../assets/images/logo.jpg">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://stomland.by/">
+    <meta property="twitter:title" content="СтомЛэнд - Лучшая стоматология в Минске">
+    <meta property="twitter:description" content="Профессиональное лечение зубов, имплантация, ортодонтия. Современное оборудование, опытные врачи.">
+    <meta property="twitter:image" content="../assets/images/logo.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .dental-blue {
+            background-color: #2563eb;
+        }
+        
+        .dental-light-blue {
+            background-color: #3b82f6;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #2563eb;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 1000;
+        }
+        
+        .scroll-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .scroll-to-top:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(37, 99, 235, 0.9), rgba(59, 130, 246, 0.9)), url('../assets/images/slider-hirurgiya.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://stomland.by/",
+        "name": "СтомЛэнд",
+        "alternateName": "Стоматологическая клиника СтомЛэнд",
+        "description": "Ведущая стоматологическая клиника в Минске. Профессиональное лечение зубов, имплантация, ортодонтия.",
+        "url": "https://stomland.by/",
+        "logo": "https://stomland.by/assets/images/logo.jpg",
+        "image": "https://stomland.by/assets/images/logo.jpg",
+        "telephone": "+375291286301",
+        "email": "info@stomland.by",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Мирошниченко, 55-2",
+            "addressLocality": "Минск",
+            "addressCountry": "BY"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "53.9006",
+            "longitude": "27.5590"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "09:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "09:00",
+                "closes": "17:00"
+            }
+        ],
+        "sameAs": [
+            "https://www.facebook.com/dentist.stomland/",
+            "https://www.instagram.com/stomland.by/"
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Ширяева Светлана Владимировна"
+        },
+        "paymentAccepted": "Cash, Credit Card",
+        "priceRange": "$$",
+        "legalName": "ООО \"СтомЛэнд\"",
+        "taxID": "191433583"
+    }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header id="header" class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="../assets/images/logo.jpg" alt="СтомЛэнд Логотип" class="h-12 w-auto">
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">СтомЛэнд</h1>
+                        <p class="text-sm text-gray-600">Стоматология в Минске</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <div class="text-right">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-phone text-blue-600"></i>
+                            <a href="tel:+375291286301" class="text-lg font-semibold text-gray-800 hover:text-blue-600 transition-colors">
+                                +375 29 128-63-01
+                            </a>
+                        </div>
+                        <p class="text-sm text-gray-600">Пн-Сб: 9:00-20:00, Вс: 9:00-17:00</p>
+                    </div>
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105">
+                        Записаться
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-gray-800 hover:text-blue-600" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Contact Info -->
+            <div class="md:hidden pb-4">
+                <div class="flex flex-col space-y-2">
+                    <a href="tel:+375291286301" class="flex items-center space-x-2 text-blue-600">
+                        <i class="fas fa-phone"></i>
+                        <span>+375 29 128-63-01</span>
+                    </a>
+                    <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-center font-medium">
+                        Записаться на прием
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav id="navigation" class="bg-blue-600 text-white">
+        <div class="container mx-auto px-4">
+            <ul class="flex flex-wrap items-center justify-center py-3 space-x-6 text-sm">
+                <li><a href="#home" class="hover:text-blue-200 transition-colors">Главная</a></li>
+                <li><a href="#services" class="hover:text-blue-200 transition-colors">Услуги</a></li>
+                <li><a href="#about" class="hover:text-blue-200 transition-colors">О клинике</a></li>
+                <li><a href="#doctors" class="hover:text-blue-200 transition-colors">Врачи</a></li>
+                <li><a href="#testimonials" class="hover:text-blue-200 transition-colors">Отзывы</a></li>
+                <li><a href="#contact" class="hover:text-blue-200 transition-colors">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 animate-fade-in">
+                    Ваша улыбка — наша миссия
+                </h2>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                    Современная стоматология в Минске с безболезненным лечением и индивидуальным подходом к каждому пациенту
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105">
+                        Записаться на консультацию
+                    </a>
+                    <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-600 transition-all duration-300">
+                        Наши услуги
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Наши услуги</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Полный спектр стоматологических услуг с использованием современного оборудования и передовых технологий
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Терапевтическая стоматология</h3>
+                    <p class="text-gray-600 mb-6">Лечение кариеса, пульпита, периодонтита. Современные пломбировочные материалы и безболезненное лечение.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Хирургическая стоматология</h3>
+                    <p class="text-gray-600 mb-6">Удаление зубов, имплантация, костная пластика. Малоинвазивные методы и быстрое восстановление.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Ортопедическая стоматология</h3>
+                    <p class="text-gray-600 mb-6">Протезирование зубов, коронки, мостовидные протезы. Восстановление функции и эстетики.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Ортодонтия</h3>
+                    <p class="text-gray-600 mb-6">Исправление прикуса, брекет-системы, элайнеры. Красивая улыбка в любом возрасте.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Эстетическая стоматология</h3>
+                    <p class="text-gray-600 mb-6">Отбеливание зубов, виниры, эстетические реставрации. Сделайте вашу улыбку совершенной.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Детская стоматология</h3>
+                    <p class="text-gray-600 mb-6">Лечение и профилактика заболеваний зубов у детей. Игровой подход и комфортная атмосфера.</p>
+                    <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Подробнее →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">О нашей клинике</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        СтомЛэнд — это современная стоматологическая клиника в Минске, которая уже много лет заботится о здоровье и красоте улыбок наших пациентов.
+                    </p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Современное оборудование</h4>
+                                <p class="text-gray-600">Используем передовые технологии для точной диагностики и эффективного лечения</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Опытные специалисты</h4>
+                                <p class="text-gray-600">Команда высококвалифицированных врачей с многолетним опытом</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Индивидуальный подход</h4>
+                                <p class="text-gray-600">Разрабатываем персональный план лечения для каждого пациента</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Безболезненное лечение</h4>
+                                <p class="text-gray-600">Современные методы анестезии для максимального комфорта</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                        Записаться на консультацию
+                    </a>
+                </div>
+                <div>
+                    <img src="../assets/images/logo.jpg" alt="СтомЛэнд клиника" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Наши специалисты</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Опытные врачи с многолетней практикой и постоянным повышением квалификации
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Doctor 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <img src="../assets/images/doctor-shablov.webp" alt="Доктор Шаблов" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Шаблов А.А.</h3>
+                        <p class="text-blue-600 font-medium mb-3">Стоматолог-хирург</p>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Опыт работы более 15 лет. Специализация: имплантация, сложное удаление зубов, костная пластика.
+                        </p>
+                        <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Записаться к врачу</a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <img src="../assets/images/doctor-medyankin.webp" alt="Доктор Медянкин" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Медянкин И.В.</h3>
+                        <p class="text-blue-600 font-medium mb-3">Стоматолог-терапевт</p>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Опыт работы более 12 лет. Специализация: эндодонтическое лечение, эстетические реставрации.
+                        </p>
+                        <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Записаться к врачу</a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="w-full h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                        <i class="fas fa-user-md text-blue-400 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Ширяева С.В.</h3>
+                        <p class="text-blue-600 font-medium mb-3">Главный врач, стоматолог-ортопед</p>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Опыт работы более 20 лет. Руководитель клиники, специализация: протезирование, ортодонтия.
+                        </p>
+                        <a href="#contact" class="text-blue-600 hover:text-blue-800 font-medium">Записаться к врачу</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Отзывы наших пациентов</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Нас рекомендуют пациенты из разных стран — это лучшая оценка нашей работы
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-semibold text-lg">
+                            В
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold text-gray-800">Виктория</h4>
+                            <p class="text-gray-600 text-sm">Франция</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Отзывы о стоматологических клиниках появились раньше чем Интернет. Поколениями люди передавали из рук в руки телефоны и адреса «проверенных» врачей. Виктория наша постоянная пациентка уже много лет. И даже сейчас, проживая в ЕС, она появляется у нас в клинике для регулярных профосмотров."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-semibold text-lg">
+                            Е
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold text-gray-800">Екатерина</h4>
+                            <p class="text-gray-600 text-sm">Минск</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Спасибо за то, что я, наконец могу улыбаться открыто, не прикрывая свой рот рукой. Тяжело было решиться на имплантацию, но там где природа дала маху, прекрасно справились Ваши доктора! Безмерно рада, что обратилась именно к вам! Вы осуществили мою давнюю мечту иметь красивые, ровные зубы без дефектов."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Контакты</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Свяжитесь с нами для записи на консультацию или получения дополнительной информации
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-lg">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Адрес клиники</h3>
+                            <p class="text-gray-600">ул. Мирошниченко, 55-2<br>г. Минск, Беларусь<br>район Зеленый Луг</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-lg">
+                            <i class="fas fa-phone text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Телефон</h3>
+                            <a href="tel:+375291286301" class="text-blue-600 hover:text-blue-800 text-lg font-medium">
+                                +375 29 128-63-01
+                            </a>
+                            <p class="text-gray-600 text-sm">WhatsApp, Viber, Telegram</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-lg">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Email</h3>
+                            <a href="mailto:info@stomland.by" class="text-blue-600 hover:text-blue-800 font-medium">
+                                info@stomland.by
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-lg">
+                            <i class="fas fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Режим работы</h3>
+                            <p class="text-gray-600">Пн-Сб: 9:00 — 20:00<br>Вс: 9:00 — 17:00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Schema Image -->
+                    <div class="mt-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Схема прохода</h3>
+                        <img src="../assets/images/schema-prohoda.jpg" alt="Схема прохода к стоматологии" class="rounded-lg shadow-lg">
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Записаться на прием</h3>
+                    <form class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Имя *</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Услуга</label>
+                            <select id="service" name="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                <option value="">Выберите услугу</option>
+                                <option value="consultation">Консультация</option>
+                                <option value="therapy">Терапевтическая стоматология</option>
+                                <option value="surgery">Хирургическая стоматология</option>
+                                <option value="orthopedics">Ортопедическая стоматология</option>
+                                <option value="orthodontics">Ортодонтия</option>
+                                <option value="esthetics">Эстетическая стоматология</option>
+                                <option value="pediatric">Детская стоматология</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Сообщение</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Опишите вашу проблему или пожелания..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105">
+                            Отправить заявку
+                        </button>
+                        
+                        <p class="text-sm text-gray-600 text-center">
+                            Нажимая "Отправить заявку", вы соглашаетесь с обработкой персональных данных
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="../assets/images/logo.jpg" alt="СтомЛэнд" class="h-10 w-auto">
+                        <h3 class="text-xl font-bold">СтомЛэнд</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Современная стоматологическая клиника в Минске с индивидуальным подходом к каждому пациенту.
+                    </p>
+                    <div class="text-sm text-gray-400">
+                        <p>ООО "СтомЛэнд"</p>
+                        <p>УНП: 191433583</p>
+                    </div>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Услуги</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#services" class="hover:text-blue-400 transition-colors">Терапевтическая стоматология</a></li>
+                        <li><a href="#services" class="hover:text-blue-400 transition-colors">Хирургическая стоматология</a></li>
+                        <li><a href="#services" class="hover:text-blue-400 transition-colors">Ортопедическая стоматология</a></li>
+                        <li><a href="#services" class="hover:text-blue-400 transition-colors">Ортодонтия</a></li>
+                        <li><a href="#services" class="hover:text-blue-400 transition-colors">Эстетическая стоматология</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Контакты</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>ул. Мирошниченко, 55-2</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+375291286301" class="hover:text-blue-400 transition-colors">+375 29 128-63-01</a>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@stomland.by" class="hover:text-blue-400 transition-colors">info@stomland.by</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Working Hours -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Режим работы</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <div>Пн-Сб: 9:00 — 20:00</div>
+                        <div>Вс: 9:00 — 17:00</div>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="text-lg font-semibold mb-4">Мы в соцсетях</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.facebook.com/dentist.stomland/" class="text-gray-300 hover:text-blue-400 transition-colors text-xl">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/stomland.by/" class="text-gray-300 hover:text-blue-400 transition-colors text-xl">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 СтомЛэнд. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Scroll to top functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('visible');
+            } else {
+                scrollToTopBtn.classList.remove('visible');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Form submission handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would typically send the data to your server
+            console.log('Form data:', data);
+            
+            // Show success message
+            alert('Спасибо за вашу заявку! Мы свяжемся с вами в ближайшее время.');
+            event.target.reset();
+        }
+        
+        // Mobile menu toggle (if needed)
+        function toggleMobileMenu() {
+            // Implementation for mobile menu if needed
+            console.log('Mobile menu toggled');
+        }
+        
+        // Add animation classes on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+    
+    <!-- Animation CSS -->
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</body>
+</html>
